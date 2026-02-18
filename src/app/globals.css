@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg:          #F4F1EE;
+  --color-bg-warm:     #EAE4DC;
+  --color-bg-section:  #D6DDD8;
+  --color-bg-lavender: #C9D4CF;
+  --color-bg-cta:      #2C3E35;
+  --color-bg-footer:   #DDD5C8;
+  --color-accent:      #4A7C6F;
+  --color-dark:        #2C3E35;
+  --color-btn:         #C8D8D0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", Georgia, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: "DM Serif Display", Georgia, serif;
+}
+
+/* ── Global button hover effects ── */
+
+/* All bordered dark buttons — Hero, Intro, Support */
+.btn-dark {
+  display: inline-block;
+  border: 1px solid #2C3E35;
+  padding: 12px 28px;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #2C3E35;
+  text-decoration: none;
+  font-family: 'DM Sans', sans-serif;
+  background-color: transparent;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.btn-dark:hover {
+  background-color: #2C3E35;
+  color: #F4F1EE;
+}
+
+/* White bordered button — FinalCTA section */
+.btn-light {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,0.6);
+  padding: 12px 32px;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'DM Sans', sans-serif;
+  background-color: transparent;
+  transition: background-color 0.25s ease;
+}
+.btn-light:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+/* Sage filled button — About section */
+.btn-sage {
+  display: inline-block;
+  background-color: #F4F1EE;
+  border: 1px solid rgba(44,62,53,0.3);
+  padding: 11px 28px;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #2C3E35;
+  text-decoration: none;
+  font-family: 'DM Sans', sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.btn-sage:hover {
+  background-color: #2C3E35;
+  color: #F4F1EE;
+}
+
+/* Hide Next.js dev mode indicators */
+button[aria-label="Hide build error"] { display: none !important; }
+nextjs-portal { display: none !important; }
+#__next-build-watcher, #webpack-dev-server-client-overlay { display: none !important; }
+
+/* ── Mobile responsive fixes ── */
+@media (max-width: 768px) {
+  /* Hero mobile */
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    min-height: auto !important;
+    padding: 32px 20px !important;
+    gap: 32px !important;
+  }
+
+  /* Section grids stack on mobile */
+  .section-grid {
+    grid-template-columns: 1fr !important;
+    min-height: auto !important;
+  }
+
+  /* Reduce section padding on mobile */
+  .section-padded {
+    padding: 48px 20px !important;
+  }
+}
